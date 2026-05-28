@@ -1,0 +1,4 @@
+mongodb+srv://imagesstech_db_user:kiPNgUens1h1FPts@cluster0.5y4fufi.mongodb.net/?appName=Cluster0
+user imagesstech_db_user
+pass kiPNgUens1h1FPts
+http://192.168.1.142:3000/data
